@@ -170,11 +170,10 @@ giorno_costo_min <- names(vettore_costi)[vettore_costi == costo_minimo]
 # di conoscere la lunghezza di un vettore è `length()`, passando come argomento
 # il vettore di cui si vuole conoscere la lunghezza. Ad esempio, per conoscere
 # la lunghezza del vettore denominato `vettore_costi`, scriverei:
-lenght(vettore_costi)
+length(vettore_costi)
 
 #--> domande per te:
-# scrivi qui di seguito il comando R che puoi utilizzare per conoscere la lunghezza
-# del vettore `vettore_selezione`.
+# con quale comando R puoi conoscere la lunghezza del vettore `vettore_selezione`?
 
 
 ```
