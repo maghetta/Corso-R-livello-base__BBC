@@ -14,24 +14,21 @@ title: Aiuto e Pacchetti in R
 # - come controllare quali pacchetti stai utilizzando nella sessione di lavoro.
 
 
-## Ottenere aiuto su una funzione di cui conosci il nome
+## Ottenere aiuto su una funzione R di cui conosci il nome
 
 # R è un linguaggio molto ben documentato ed è supportato da una comunità
-# di utenti ampia e attiva.
-#
-# Immagina di conoscere già il nome di una funzione, ma di non sapere:
-#
-# - quali argomenti accetta;
-# - che cosa restituisce;
-# - quali parametri permettono di modificarne il comportamento;
-# - come utilizzarla correttamente.
-#
-# In questo caso puoi aprire la relativa pagina di documentazione digitando:
+# di utenti ampia e attiva. Immagina di conoscere già il nome di una funzione R
+# che vuoi usare, pensa ad esempio alle funzioni R che hai conosciuto nei tutorial
+# fatti fin qui, ma di avere dubbi su come utilizzarla, o come modificarne il
+# comportamento di default. Ad esempio, di non sapere quali argomenti accetta.
 
-# ?nome_della_funzione
+# In questo caso puoi aprire la relativa pagina di documentazione digitando:
+# `?<nome_della_funzione>`. Così ad esempio, per aprire la pagina di documentazione
+# della funzione `row.names()` puoi utilizzare il comando:
+?row.names
 
 # Domanda per te: quale comando R useresti per consultare la documentazione della funzione
-# `row.names()`?
+# `plot()`?
 
 
 # In alternativa, puoi usare la funzione `help()` per consultare la relativa pagina di documentazione di una data funzione.
