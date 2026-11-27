@@ -1,3 +1,8 @@
+---
+title: Aiuto e Pacchetti in R
+---
+
+```markdown
 ## Ottenere aiuto e utilizzare i pacchetti in R
 
 # In questo tutorial imparerai:
@@ -421,21 +426,4 @@ sessionInfo()
 #    - almeno una funzione messa a disposizione dal pacchetto.
 
 
-## Ricorda
-
-# - Se conosci il nome della funzione, utilizza `?nome_funzione`.
-#
-# - Se non conosci il nome della funzione, utilizza `help.search()` oppure `??`.
-#
-# - Formula ricerche precise e, quando possibile, prova anche in inglese.
-#
-# - `install.packages()` installa un pacchetto sul computer.
-#
-# - `library()` carica un pacchetto nella sessione corrente.
-#
-# - Un pacchetto deve essere installato una volta, ma deve essere caricato
-#   nuovamente a ogni nuova sessione in cui vuoi utilizzarlo.
-#
-# - `sessionInfo()` mostra le principali informazioni sulla sessione di R.
-#
-# - La documentazione e gli esempi sono parte integrante del lavoro in R.
+```
