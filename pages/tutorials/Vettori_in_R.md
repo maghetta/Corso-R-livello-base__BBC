@@ -168,11 +168,13 @@ giorno_costo_min <- names(vettore_costi)[vettore_costi == costo_minimo]
 # Un vettore è un oggetto R monodimensionale. La sua lunghezza corrisponde
 # al numero di elementi che lo compongono. In R la funzione che permette
 # di conoscere la lunghezza di un vettore è `length()`, passando come argomento
-# il vettore di cui si vuole conoscere la lunghezza.
+# il vettore di cui si vuole conoscere la lunghezza. Ad esempio, per conoscere
+# la lunghezza del vettore denominato `vettore_costi`, scriverei:
+lenght(vettore_costi)
 
 #--> domande per te:
 # scrivi qui di seguito il comando R che puoi utilizzare per conoscere la lunghezza
-# del vettore denominato `vettore_selezione`.
+# del vettore `vettore_selezione`.
 
 
 ```
