@@ -12,6 +12,7 @@ title: Vettori in R
 # - Assegnare nomi agli elementi
 # - Effettuare calcoli aritmetici e confronti
 # - Selezionare specifici elementi di un vettore
+# - Controllare la lunghezza di un vettore
 
 # Creazione di vettori
 
@@ -160,5 +161,18 @@ giorno_costo_min <- names(vettore_costi)[vettore_costi == costo_minimo]
 #--> domande per te:
 # in quale giorno della settimana si è registrato il costo massimo?
 # in quale giorno il costo minimo?
+
+
+# Controllare la lunghezza di un vettore
+
+# Un vettore è un oggetto R monodimensionale. La sua lunghezza corrisponde
+# al numero di elementi che lo compongono. In R la funzione che permette
+# di conoscere la lunghezza di un vettore è `length()`, passando come argomento
+# il vettore di cui si vuole conoscere la lunghezza.
+
+#--> domande per te:
+# scrivi qui di seguito il comando R che puoi utilizzare per conoscere la lunghezza
+# del vettore denominato `vettore_selezione`.
+
 
 ```
