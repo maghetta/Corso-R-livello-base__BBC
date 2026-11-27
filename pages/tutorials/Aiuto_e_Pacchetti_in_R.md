@@ -11,7 +11,7 @@ title: Aiuto e Pacchetti in R
 # - come cercare una funzione quando non ne conosci ancora il nome;
 # - che cosa sono i pacchetti di R;
 # - come installare e caricare un pacchetto;
-# - come controllare quali pacchetti sono disponibili nella sessione di lavoro.
+# - come controllare quali pacchetti stai utilizzando nella sessione di lavoro.
 
 
 ## Ottenere aiuto su una funzione di cui conosci il nome
@@ -414,9 +414,18 @@ vignette(package = "A3")
 
 ??package
 
-# 5. Controlla le informazioni sulla tua sessione di lavoro.
+# 5. Come controllare quali pacchetti stai utilizzando nella sessione di lavoro
+#
+# A volte, soprattutto per garantire la futura riproducibilità del codice che stai scrivendo,
+# è utile sapere quali pacchetti R stai utilizzando nella tua sessione di lavoro
+# e in quale versione. In R esiste la funzione `sessionInfo()` per ottenere in output
+# queste informazioni (cioè, l'elenco dei pacchetti che hai caricato nella tua sezione di lavoro
+# e la loro versione).
 
 sessionInfo()
+
+# Domanda per te: 
+
 
 # 6. Scegli un pacchetto disponibile su CRAN e individua:
 #
