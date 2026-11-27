@@ -27,16 +27,20 @@ title: Aiuto e Pacchetti in R
 # della funzione `row.names()` puoi utilizzare il comando:
 ?row.names
 
-# Domanda per te: quale comando R useresti per consultare la documentazione della funzione
-# `plot()`?
+# Domanda per te:
+# 1. con quale comando R useresti per consultare la documentazione della funzione `round()`?
+# 2. cosa fa questa funzione?
+# 3. utilizza la funzione `round()` per stampare a video il valore di pi greco (3.1415926535)
+#    arrotondato alla 3a cifra decimale
 
 
-# In alternativa, puoi usare la funzione `help()` per consultare la relativa pagina di documentazione di una data funzione.
+# In alternativa, puoi usare la funzione `help()` per consultare la pagina di documentazione
+# di una data funzione R di tuo interesse.
 # Ad esempio, puoi aprire la documentazione della funzione `row.names()` digitando il comando:
 help(row.names)
 
 # Domanda per te: utilizzando la funzione `help()` in modo simile a quanto appena visto qui sopra, quale comando useresti per
-#  accedere alla documentazione della funzione `plot()` ?
+#  accedere alla documentazione della funzione `floor()` ?
 
 
 
