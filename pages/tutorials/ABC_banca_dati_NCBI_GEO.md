@@ -26,9 +26,11 @@ library(GEOquery)
 
 # In R, puoi controllare i pacchetti caricati nel tuo spazio di lavoro con il seguente comando:
 sessionInfo()
-###---> domanda per te: lancia il comando sessionInfo()e usa il suo output per trovare risposta alla seguente domanda: con quale versione del pacchetto GEOquery stai lavorando? 
+###---> domanda per te: lancia il comando `sessionInfo()` e usa il suo output per trovare risposta alla seguente domanda:
+# con quale versione del pacchetto `GEOquery` stai lavorando? 
 
 # Passaggio N.2: utilizzare il pacchetto `GEOquery` per scaricare un set di dati di espressione
+
 # Utilizzeremo la serie di dati di espressione `GSE8597` dal database Gene Expression Omnibus (GEO) nel nostro tutorial.
 # La pagina che descrive questa serie di dati nella banca dati NCBI GEO
 # è accessibile qui: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE8597
@@ -43,20 +45,23 @@ sessionInfo()
 # d. quanti tipi diversi di campioni ci sono in questo set di dati?
 
 
-# ricorda che per ottenere maggiori informazioni su una funzione di R puoi usare il comando '?'
-# ad esempio, puoi ottenere informazioni sulla funzione sum con il seguente comando:
+# Ricorda che per ottenere maggiori informazioni su una funzione di R puoi usare il comando '?'
+# ad esempio, puoi ottenere informazioni sulla funzione `sum()` con il seguente comando:
 ?sum
-# Se stai usando RStudio, vedrai la pagina di manuale della funzione aprirsi nel riquadro in basso a destra. 
-###---> domanda per te: scrivi ora il comando R per ottenere maggiori informazioni sulla funzione denominata getGEO, modificando in maniera opportuna il comando visto qui sopra per ottenere maggiori informazioni sulla funzione sum
+# Se stai usando R su RStudio, vedrai la pagina di manuale della funzione aprirsi nel riquadro in basso a destra.
 
-# Usa il comando R che segue per scaricare il set di dati GSE8597 dall abanca dati NCBI GEO nella tua sessione di lavoro R
+###---> domanda per te: modificando in maniera opportuna il comando visto qui sopra, scrivi ora il comando R
+# per ottenere maggiori informazioni sulla funzione denominata `getGEO()`.
+
+# Usa il comando R che segue per scaricare il set di dati `GSE8597` dalla banca dati NCBI GEO nella tua sessione di lavoro R
+
 gset <- getGEO("GSE8597", GSEMatrix = TRUE, AnnotGPL = TRUE)
 
 ###---> domanda per te: che tipo di oggetto è la variabile gset che hai appena creato?
-# suggerimento: puoi usare la funzione class() per verificarlo
+# suggerimento: puoi usare la funzione `class()` per verificarlo
 
 ###---> domanda per te: che lunghezza ha l'oggetto gset che hai appena creato?
-# suggerimento: puoi usare la funzione length() per verificarlo
+# suggerimento: puoi usare la funzione `length()` per verificarlo
 
 # Usa il comando R che segue per creare una variabile chiamata "dati_espressione" che contenga i dati contenuti nel primo elemento dell'oggetto gset
 dati_espressione <- gset[[1]]
