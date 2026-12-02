@@ -84,23 +84,32 @@ dati_espressione <- gset[[1]]
 # oltre ad altre informazioni sul tipo di campioni
 # e la piattaforma sperimentale utilizzata per misurare l'espressione dei geni in questo set di dati.
 
-###---> domanda per te: stampa a video il contenuto della variabile `dati_espressione` per avere un'idea del suo contenuto.
+###---> domanda per te: stampa a video il contenuto della variabile `dati_espressione`
+# per avere un'idea del suo contenuto.
 
 # Passaggio N.3: estrarre la matrice di dati di espresione dei geni
-# con la funzione exprs() posso estrarre dall'oggetto dati_espressione la matrice di 54675 righe (==geni) x 16 colonne (== campioni)
+# con la funzione `exprs()` posso estrarre dall'oggetto `dati_espressione`
+# la matrice di 54675 righe (== geni) x 16 colonne (== campioni), così:
+
 m <- exprs(dati_espressione)
-###---> domanda per te: applica all'oggeto m che hai appena creato le seguenti funzioni di R:
-# dim()
-# colnames()
-# Utilizza il risultato delle funzioni qui sopra per rispondere alle seguenti domande:
-# che dimensioni ha la matrice m ?
-# qual'è il nome della prima colonna della matrice m ?
-###---> domanda per te: come puoi visualizzare le prime 6 righe della matrice m ?
+
+###---> domanda per te: scrivi i comandi R applicati alla matrice `m` che hai appena creato per:
+
+# 1. controllare che dimensioni ha la matrice `m`
+
+# 2. controllare che nomi hanno le colonne della matrice `m`
+
+# 3. qual'è il nome della prima colonna della matrice `m` ?
+
+# 4. come puoi visualizzare le prime 6 righe della matrice `m` ?
 
 
-# Passaggio N.4: confronto l'abbondanza dei geni tra campioni dello stesso tipo e di tipo diverso
-# con la funzione summary() posso ottenere un riassunto dei valori minimi, massimi e medi delle varie colonne della matrice.
-###---> domanda per te: prova ad applicare la funzione summary alla matrice m
+# Passaggio N.4: confrontare l'abbondanza media di ciascun gene tra campioni di tipo diverso
+
+# In R, con la funzione `summary()` applicata ad una matrice posso ottenere un riassunto dei valori
+# minimi, massimi e medi delle varie colonne della matrice.
+
+###---> domanda per te: prova ad applicare la funzione `summary()` alla matrice `m`
 
 # con la funzione plot() puoi fare un grafico a dispersione in cui confrontare i livelli di abbondanza dei geni in una colonna della matrice  m rispetto ad un'altra. Ad esempio, con il codice che segue faccio un plot dei primi due campioni della matrice m:
 x <- m[,1] 
