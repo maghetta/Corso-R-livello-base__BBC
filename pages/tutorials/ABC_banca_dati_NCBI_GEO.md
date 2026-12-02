@@ -60,16 +60,21 @@ gset <- getGEO("GSE8597", GSEMatrix = TRUE, AnnotGPL = TRUE)
 ###---> domanda per te: che tipo di oggetto è la variabile gset che hai appena creato?
 # suggerimento: puoi usare la funzione `class()` per verificarlo
 
-###---> domanda per te: che lunghezza ha l'oggetto gset che hai appena creato?
+###---> domanda per te: che lunghezza ha l'oggetto `gset` che hai appena creato?
 # suggerimento: puoi usare la funzione `length()` per verificarlo
 
-# Usa il comando R che segue per creare una variabile chiamata "dati_espressione" che contenga i dati contenuti nel primo elemento dell'oggetto gset
+# Usa il comando R che segue per creare una variabile chiamata "dati_espressione"
+# che contenga i dati contenuti nel primo elemento dell'oggetto `gset`
 dati_espressione <- gset[[1]]
 
-# I dati di espressione che hai scaricato contengono una matrice di 54675 righe (== geni di cui hai misurato l'abbondanza) e 16 colonne (==campioni di tipo diverso in cui hai misurato l'espressione dei geni), oltre ad altre informazioni sul tipo di campioni e la piattaforma sperimentale utilizzata per misurare l'espressione dei geni in questo set di dati
-###---> domanda per te: stampa a video il contenuto della variabile dati_espressione per avere un'idea del suo contenuto
+# I dati di espressione che hai scaricato contengono una matrice di 54675 righe (== geni di cui hai misurato l'abbondanza)
+# e 16 colonne (==campioni di tipo diverso in cui hai misurato l'espressione dei geni),
+# oltre ad altre informazioni sul tipo di campioni
+# e la piattaforma sperimentale utilizzata per misurare l'espressione dei geni in questo set di dati.
 
-# Passaggio N.3: estraggo la matrice di dati di espresione dei geni
+###---> domanda per te: stampa a video il contenuto della variabile `dati_espressione` per avere un'idea del suo contenuto.
+
+# Passaggio N.3: estrarre la matrice di dati di espresione dei geni
 # con la funzione exprs() posso estrarre dall'oggetto dati_espressione la matrice di 54675 righe (==geni) x 16 colonne (== campioni)
 m <- exprs(dati_espressione)
 ###---> domanda per te: applica all'oggeto m che hai appena creato le seguenti funzioni di R:
