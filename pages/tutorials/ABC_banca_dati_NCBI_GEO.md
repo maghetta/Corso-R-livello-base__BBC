@@ -120,12 +120,16 @@ x <- m[,1]
 y <- m[,2]
 plot(x, y, main="confronto di espressione genica tra campioni 1 e 2", col.main="blue")
 
-# NOTA: nel plot qui sopra, ogni punto rappresenta il livello di abbondanza di un gene. Tanto più il punto si trova sulla diagonale che divide il piano, tanto più i livelli di abbondanza di quel gene sono simili nei due campioni considerati.
-# Nel plot posso evidenziare quanto simili sono i livelli di abbondanza dei geni nei due campioni considerati aggiungendo al plot una retta di regressione lineare, con il seguente codice R:
+# NOTA: nel plot qui sopra, ogni punto rappresenta il livello di abbondanza di un gene.
+# Tanto più il punto si trova sulla diagonale che divide il piano,
+# tanto più i livelli di abbondanza di quel gene sono simili nei due campioni considerati.
+# Nel plot posso evidenziare quanto simili sono i livelli di abbondanza dei geni nei due campioni considerati
+# aggiungendo al plot una retta di regressione lineare, con il seguente codice R:
+
 modello <- lm(y ~ x) 				# comando che calcola la regressione lineare
 abline(modello, col = "red", lwd = 2, lty=2)	# comando che aggiunge la retta di regressione al plot
 
-# in particolare, nella funzione abline() qui sopra: 
+# in particolare, nella funzione `abline()` qui sopra: 
 # col = "red"	--> definisce il colore della retta (color)
 # lwd = 2 --> definisce lo spessore della retta (line width)
 # lty = 2 --> definisce il tipo di retta: 1 = continua; 2 = tratteggiata (line type)
