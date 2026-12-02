@@ -340,16 +340,11 @@ sessionInfo()
 
 # 5. Scrivi il comando R che ti permette di controllare quali pacchetti stai utilizzando nella sessione di lavoro
 
-
-# Domanda per te: 
-
-
-# 6. Scegli un pacchetto disponibile su CRAN e individua:
+# 6. Scorri l'elenco dei pacchetti R disponibili su CRAN ()
+#    e scegline uno. Poi prova a rispondere alle seguenti domande:
 #
-#    - lo scopo del pacchetto;
-#    - la sua pagina di documentazione;
-#    - le eventuali vignette;
-#    - almeno una funzione messa a disposizione dal pacchetto.
+#    - a che serve questo pacchetto?
+#    - con quale comando R puoi installarlo?
 
 
 ```
