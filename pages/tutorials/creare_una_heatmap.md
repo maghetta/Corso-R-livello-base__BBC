@@ -36,7 +36,7 @@ righe_a_caso <- sample( row.names(m), size=55, replace = FALSE )
 # nella funzione qui sopra: 
 #____il primo argomento definisce il vettore da cui pescare (nel nostro caso: le righe della matrice m )
 #____il secondo argomento (size = 55) definisce quanti oggetti si vuole pescare (nel nostro caso, 55)
-#____il terzo argomento (replace = FALSE) specifica se si può pescare più volte lo stesso oggetto oppure no (nel nostro caso, NO)
+#____il terzo argomento (replace = FALSE) specifica se si può pescare più volte lo stesso oggetto oppure no
 
 # con il comando seguente, creo una matrice chiamata `test` composta da:
 #  - le 55 righe estratte a caso dalla matrice `m`
@@ -45,7 +45,8 @@ test <- m[righe_a_caso, ]
 
 # DOMANDA per te: con quale comando R puoi controllare che dimensioni ha questa matrice?
 
-# DOMANDA per te: come creeresti una simile matrice chiamata `test2` composta di 60 righe, pescate sempre a caso dalla matrice `m`?
+# DOMANDA per te: come creeresti una simile matrice chiamata `test2` composta di 60 righe,
+# pescate sempre a caso dalla matrice `m`?
 
 # DOMANDA per te: con quale comando R puoi stampare a video il contenuto della matrice `test2` da te appena creata?
 
