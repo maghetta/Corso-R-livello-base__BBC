@@ -10,8 +10,8 @@ title: ABC banca dati NCBI GEO da R
 
 # Per installare un pacchetto BIOCONDUCTOR, devi utilizzare la funzione R `BiocManager::install()`.
 # Ad esempio, per installare il pacchetto `GEOquery` di BIOCONDUCTOR, dovrai usare i seguenti due comandi R:
-if (!require("BiocManager", quietly = TRUE)) install.packages("BiocManager") 	# Installa il gestore di pacchetti Bioconductor, se non è già installato.
-if (!requireNamespace('GEOquery')) {BiocManager::install("GEOquery")} 		# Installa il pacchetto GEOquery, se non è già installato 
+if (!require("BiocManager", quietly = TRUE)) install.packages("BiocManager") 	# Installa il gestore di pacchetti Bioconductor
+if (!requireNamespace('GEOquery')) {BiocManager::install("GEOquery")} 		    # Installa il pacchetto `GEOquery`
 
 # ATTENZIONE: mentre viene scaricato e installato in R/RStusio il pacchetto richiesto, vengono stampati a video un gran numero di messaggi.
 # Al termine dell'installazione - SE AVVENUTA con successo - vedrai stampata la rassicurante scritta `(DONE)`
