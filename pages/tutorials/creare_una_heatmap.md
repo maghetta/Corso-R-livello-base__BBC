@@ -10,7 +10,8 @@ title: Creare una heatmap in R
 
 ### Heatmaps
 # Un metodo comune per visualizzare i dati di espressione genica è con una heatmap,
-# cioé una mappa in 2 dimensioni che mostra l'entità di un fenomeno (ad esempio, il livello di espressione dei geni)
+# cioé una mappa in 2 dimensioni che mostra l'entità di un fenomeno
+# (ad esempio, il livello di espressione dei geni)
 # come gradiente di colore. La variazione del colore può essere di tonalità o intensità,
 # fornendo al lettore evidenti indizi visivi su come il fenomeno è raggruppato o varia nello spazio.
 
