@@ -49,7 +49,8 @@ sessionInfo()
 
 # b. Traduci ora il titolo in italiano, e copia la traduzione qui sotto.
 
-# c. scorri la pagina del set di dati fino a trovare la voce "samples" (=campioni): quanti campioni sono inclusi in questo set di dati?
+# c. scorri la pagina del set di dati fino a trovare la voce "samples" (=campioni):
+#    quanti campioni sono inclusi in questo set di dati?
 
 # d. quanti tipi diversi di campioni ci sono in questo set di dati?
 
@@ -62,7 +63,8 @@ sessionInfo()
 ###---> domanda per te: modificando in maniera opportuna il comando visto qui sopra, scrivi ora il comando R
 # per ottenere maggiori informazioni sulla funzione denominata `getGEO()`.
 
-# Usa il comando R che segue per scaricare il set di dati `GSE8597` dalla banca dati NCBI GEO nella tua sessione di lavoro R
+# Usa il comando R che segue per scaricare il set di dati `GSE8597` dalla banca dati NCBI GEO
+# nella tua sessione di lavoro R
 
 gset <- getGEO("GSE8597", GSEMatrix = TRUE, AnnotGPL = TRUE)
 
@@ -76,8 +78,9 @@ gset <- getGEO("GSE8597", GSEMatrix = TRUE, AnnotGPL = TRUE)
 # che contenga i dati contenuti nel primo elemento dell'oggetto `gset`
 dati_espressione <- gset[[1]]
 
-# I dati di espressione che hai scaricato contengono una matrice di 54675 righe (== geni di cui hai misurato l'abbondanza)
-# e 16 colonne (==campioni di tipo diverso in cui hai misurato l'espressione dei geni),
+# I dati di espressione che hai appena scaricato sono contenuti in un oggetto di tipo matrice
+# composta di 54675 righe (== geni di cui sono stati misurati i livelli di espressione)
+# e 16 colonne (== campioni di tipo diverso cui questi livelli di espressione di riferiscono),
 # oltre ad altre informazioni sul tipo di campioni
 # e la piattaforma sperimentale utilizzata per misurare l'espressione dei geni in questo set di dati.
 
