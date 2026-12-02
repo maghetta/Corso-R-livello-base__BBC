@@ -1,5 +1,5 @@
 ---
-title: Ottenere dati di espressione dalla banca dati NCBI GEO in R
+title: Ottenere dati dalla banca dati NCBI GEO in R
 ---
 
 ```markdown
