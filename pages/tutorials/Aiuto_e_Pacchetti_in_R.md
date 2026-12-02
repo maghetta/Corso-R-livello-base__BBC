@@ -90,8 +90,8 @@ example(sum)
 
 # R eseguirà nella console gli esempi presenti nella relativa documentazione.
 
-# --> domanda per te: quali oggetti vengono creati o stampati eseguendo
-#     il comando qui sopra?
+# --> domanda per te: puoi passare alla funzione `sum()` argomenti diversi?
+#     ad esempio, potresti sommare: x=5 e y=c(45,89,567)? se si, con quale comando?
 
 
 ## Cercare aiuto quando non conosci il nome della funzione
