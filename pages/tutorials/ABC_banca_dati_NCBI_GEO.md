@@ -1,12 +1,24 @@
+---
+title: ABC banca dati NCBI GEO da R
+---
 
-ottenere dati di espressione dalla banca dati NCBI GEO UTILIZZANDO IL PACCHETTO geoQUERY di R/BIOCONDUCTOR
+```markdown
+# Questo tutorial ti insegna i passaggi di base per ottenere dati di espressione dalla banca dati NCBI GEO
+# utilizzando il pacchetto `GEOquery` di R/BIOCONDUCTOR
 
-# Passaggio N.1: installo il pacchetto GEOquery
-# Per installare i pacchetti di BIOCONDUCTOR necessari per eseguire il tutorial, copia e incolla il seguente codice nella console di R  
-# ATTENZIONE: durante il download e l'installazione dei pacchetti indicati, verrà stampato a schermo un gran numero di messaggi. Al termine dell'installazione - SE AVVENUTA con successo - vedrai LA SCRITTA (DONE)
-if (!require("BiocManager", quietly = TRUE)) install.packages("BiocManager") 	# Installa Bioconductor, se non è già installato.
+# Passaggio N.1: installo il pacchetto `GEOquery`
+
+# Per installare un pacchetto BIOCONDUCTOR, devi utilizzare la funzione R `BiocManager::install()`.
+# Ad esempio, per installare il pacchetto `GEOquery` di BIOCONDUCTOR, dovrai usare i seguenti due comandi R:
+if (!require("BiocManager", quietly = TRUE)) install.packages("BiocManager") 	# Installa il gestore di pacchetti Bioconductor, se non è già installato.
 if (!requireNamespace('GEOquery')) {BiocManager::install("GEOquery")} 		# Installa il pacchetto GEOquery, se non è già installato 
-# Per verificare che l'installazione DEL PACCHETTO GEOQUERY sia avvenuta correttamente, prova ORA a caricare il pacchetto nella sessione DI LAVORO UTILIZZANDO LA FUNZIONE library():
+
+# ATTENZIONE: mentre viene scaricato e installato in R/RStusio il pacchetto richiesto, vengono stampati a video un gran numero di messaggi.
+# Al termine dell'installazione - SE AVVENUTA con successo - vedrai stampata la rassicurante scritta `(DONE)`
+
+
+# Per verificare che l'installazione DEL PACCHETTO `GEOquery` sia avvenuta correttamente,
+# prova a caricare il pacchetto nella tua sessione di lavoro corrente, utilizzando la funzione `library()`:
 library(GEOquery)
 
 ###---> domanda per te: ipotizzando di aver appena scaricato e installato con successo sul tuo PC un pacchetto chiamato "pippo", scrivi 
@@ -76,6 +88,7 @@ abline(modello, col = "red", lwd = 2, lty=2)	# comando che aggiunge la retta di 
 # col = "red"	--> definisce il colore della retta (color)
 # lwd = 2 --> definisce lo spessore della retta (line width)
 # lty = 2 --> definisce il tipo di retta: 1 = continua; 2 = tratteggiata (line type)
+```
 
 ###---> domanda per te: prova a modificare il codice del plot qui sopra per:
 # a.) fare un plot di confronto dei livelli di abbondanza dei geni tra il campione 1 e il campione 6.  (modifica opportunamente  anche il titolo)
