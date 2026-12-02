@@ -220,32 +220,26 @@ help.search("clustering")
 
 # Per installare un pacchetto utilizziamo la funzione `install.packages()`.
 #
-# Il nome del pacchetto deve essere scritto tra virgolette:
+# Il nome del pacchetto deve essere scritto tra virgolette. Ad esempio,
+# per installare un pacchetto R che si chiama `A3` utilizzeremo il comando:
 
 install.packages("A3")
 
 # L'installazione:
 #
 # - scarica il pacchetto da un repository, generalmente CRAN;
-# - salva il pacchetto sul computer;
-# - richiede normalmente una connessione a Internet;
-# - deve essere eseguita soltanto la prima volta.
-#
-# Potrebbe essere necessario ripeterla se:
-#
-# - il pacchetto è stato rimosso dal computer;
-# - utilizziamo R su un altro computer;
-# - vogliamo installare una versione aggiornata.
-#
-# NOTA: l'installazione può essere effettuata soltanto in un ambiente nel
-# quale disponiamo dei permessi necessari. In alcuni computer condivisi o
-# gestiti da un'organizzazione tali permessi potrebbero essere limitati.
+# - salva il pacchetto sul computer locale su cui si sta lavorando;
+# - richiede una connessione a Internet funzionante;
+# - deve essere eseguita soltanto la prima volta che si utilizza un pacchetto.
 
 
 ## Passaggio 2: caricare un pacchetto
 
-# Dopo aver installato il pacchetto, dobbiamo caricarlo nella sessione
-# di lavoro utilizzando la funzione `library()`:
+# Dopo aver installato il pacchetto, per utilizzarlo
+# dobbiamo caricarlo nella sessione di lavoro R attiva.
+# Per caricare un pacchetto R nella nostra sessione di lavoro
+# utilizzando la funzione `library()`.
+# Ad esempio, per carcare il pacchetto `A3` utilizzeremo il comando:
 
 library(A3)
 
@@ -264,11 +258,11 @@ library(A3)
 # install.packages("A3")  # una volta sola: installa il pacchetto sul computer
 # library(A3)             # a ogni nuova sessione: carica il pacchetto in R
 
-# --> domanda per te: quale dei due comandi richiede che il nome del
+# --> domanda per te: quale dei due comandi qui sopra richiede che il nome del
 #     pacchetto sia scritto tra virgolette?
 #
-# --> domanda per te: quale comando dovrai ripetere dopo avere chiuso
-#     e riaperto R?
+# --> domanda per te: quale dei due comandi qui sopra dovrai ripetere dopo avere chiuso
+#     e riaperto il programma R/RStudio?
 
 
 ## Che cosa succede se un pacchetto non è installato?
@@ -329,52 +323,6 @@ sessionInfo()
 # --> domanda per te: riesci a individuare i pacchetti attualmente collegati
 #     alla tua sessione?
 
-
-## Consultare la documentazione di un pacchetto
-
-# Per ottenere informazioni generali su un pacchetto già installato puoi
-# utilizzare:
-
-help(package = "A3")
-
-# Per vedere l'elenco dei file di documentazione e delle funzioni esportate
-# dal pacchetto puoi anche scrivere:
-
-library(help = "A3")
-
-# Molti pacchetti contengono inoltre documenti introduttivi più estesi,
-# chiamati vignette.
-#
-# Per vedere le vignette disponibili per tutti i pacchetti installati:
-
-vignette()
-
-# Per cercare le vignette di un pacchetto specifico:
-
-vignette(package = "A3")
-
-# Non tutti i pacchetti contengono una vignetta. In quel caso R potrebbe
-# non mostrare alcun documento.
-
-
-## Cercare informazioni sull'installazione dei pacchetti
-
-# Anche per imparare a installare e caricare i pacchetti possiamo applicare
-# i metodi di ricerca appena incontrati.
-#
-# Ad esempio, possiamo cercare in rete:
-
-# "come installare e caricare pacchetti in R"
-
-# oppure, in inglese:
-
-# "how to install and load packages in R"
-
-# --> domanda per te: confronta i risultati delle due ricerche.
-#
-#     Quale delle due produce più risultati?
-#
-#     Hai trovato la differenza tra `install.packages()` e `library()`?
 
 
 ## Piccola esercitazione finale
