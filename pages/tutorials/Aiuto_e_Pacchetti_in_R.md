@@ -221,9 +221,9 @@ help.search("clustering")
 # Per installare un pacchetto utilizziamo la funzione `install.packages()`.
 #
 # Il nome del pacchetto deve essere scritto tra virgolette. Ad esempio,
-# per installare un pacchetto R che si chiama `A3` utilizzeremo il comando:
+# per installare un pacchetto R che si chiama `AcademicThemes` utilizzeremo il comando:
 
-install.packages("A3")
+install.packages("AcademicThemes")
 
 # L'installazione:
 #
@@ -239,9 +239,9 @@ install.packages("A3")
 # dobbiamo caricarlo nella sessione di lavoro R attiva.
 # Per caricare un pacchetto R nella nostra sessione di lavoro
 # utilizzando la funzione `library()`.
-# Ad esempio, per carcare il pacchetto `A3` utilizzeremo il comando:
+# Ad esempio, per carcare il pacchetto `AcademicThemes` utilizzeremo il comando:
 
-library(A3)
+library(AcademicThemes)
 
 # In `library()` il nome del pacchetto viene normalmente scritto senza
 # virgolette.
@@ -255,8 +255,8 @@ library(A3)
 
 # Riassumendo:
 
-# install.packages("A3")  # una volta sola: installa il pacchetto sul computer
-# library(A3)             # a ogni nuova sessione: carica il pacchetto in R
+# install.packages("AcademicThemes")  # una volta sola: installa il pacchetto sul computer
+# library(AcademicThemes)             # a ogni nuova sessione: carica il pacchetto in R
 
 # --> domanda per te: quale dei due comandi qui sopra richiede che il nome del
 #     pacchetto sia scritto tra virgolette?
@@ -275,13 +275,8 @@ library(A3)
 
 # Error in library(A3) : there is no package called 'A3'
 
-# In questo caso dobbiamo prima installare il pacchetto:
-
-install.packages("A3")
-
-# e poi caricarlo:
-
-library(A3)
+# In questo caso dobbiamo prima installare il pacchetto con il comando 'install.packages()',
+e poi caricarlo nella sessione di lavoro R con il comando 'library()'
 
 
 ## Utilizzare una funzione indicando esplicitamente il pacchetto
@@ -306,6 +301,12 @@ utils::head(USArrests)
 
 ## Controllare i pacchetti della sessione di lavoro
 
+# A volte, soprattutto per garantire la futura riproducibilità del codice che stai scrivendo,
+# è utile sapere quali pacchetti R stai utilizzando nella tua sessione di lavoro
+# e in quale versione. In R esiste la funzione `sessionInfo()` per ottenere in output
+# queste informazioni (cioè, l'elenco dei pacchetti che hai caricato nella tua sezione di lavoro
+# e la loro versione).
+
 # La funzione `sessionInfo()` mostra informazioni sulla sessione corrente,
 # tra cui:
 #
@@ -325,34 +326,20 @@ sessionInfo()
 
 
 
-## Piccola esercitazione finale
+## [extra] Piccola esercitazione finale
 
-# 1. Consulta la documentazione della funzione `head()`.
+# 1. Scrivi il comando R per accedere alla documentazione della funzione `head()`.
 
-?head
+# 2. Individua quale è l'argomento della funzione `head()` con cui
+#    puoi scegliere il numero esatto di righe da visualizzare.
 
-# 2. Individua l'argomento con cui puoi scegliere il numero di righe
-#    da visualizzare.
-
-# 3. Usa `head()` per stampare le prime otto righe del dataset `USArrests`.
-
-# Scrivi qui sotto il tuo comando:
-
+# 3. Scrivi il comando R per stampare a video le prime nove righe del dataset `USArrests`.
 
 # 4. Cerca nella documentazione di R le pagine che contengono la parola
 #    "package".
 
-??package
+# 5. Scrivi il comando R che ti permette di controllare quali pacchetti stai utilizzando nella sessione di lavoro
 
-# 5. Come controllare quali pacchetti stai utilizzando nella sessione di lavoro
-#
-# A volte, soprattutto per garantire la futura riproducibilità del codice che stai scrivendo,
-# è utile sapere quali pacchetti R stai utilizzando nella tua sessione di lavoro
-# e in quale versione. In R esiste la funzione `sessionInfo()` per ottenere in output
-# queste informazioni (cioè, l'elenco dei pacchetti che hai caricato nella tua sezione di lavoro
-# e la loro versione).
-
-sessionInfo()
 
 # Domanda per te: 
 
