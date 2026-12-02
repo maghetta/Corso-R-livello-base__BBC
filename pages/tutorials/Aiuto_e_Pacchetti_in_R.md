@@ -107,17 +107,17 @@ example(sum)
 # La funzione `help.search()` cerca una o più parole chiave nelle pagine
 # della documentazione disponibili nella nostra installazione di R.
 #
-# Proviamo, ad esempio, a cercare la parola "expression":
+# Proviamo, ad esempio, a cercare tutte le funzioni R legate alla parola "clustering":
 
-help.search("expression")
+help.search("clustering")
 
 # Lo stesso risultato può essere ottenuto utilizzando l'operatore `??`:
 
-??expression
+??clustering
 
 # Se la ricerca è formata da più parole, è opportuno inserirla tra virgolette:
 
-??"linear model"
+??"violin plot"
 
 # I risultati vengono generalmente riportati nel formato:
 
@@ -125,46 +125,40 @@ help.search("expression")
 
 # Il simbolo `::` separa quindi:
 #
-# - il nome del pacchetto;
-# - il nome della funzione o dell'argomento documentato.
+# - il nome del pacchetto (a sx del simbolo `::`);
+# - il nome della funzione o dell'argomento documentato (a dx del simbolo `::`).
 #
 # Accanto a ogni risultato viene riportata anche una breve descrizione.
 
-# --> domanda per te: prova a cercare nella documentazione di R la parola:
+# --> domanda per te: modificando uno dei due esempi appena mostrai (`??"violin plot"`
+# o `help.search("clustering")`), prova a cercare tutte le funzioni R legate alla parola
+# "heatmap".
+#    Nel risultato che hai ottenuto con la tua ricerca, sai individuare quale
+# funzione R puoi usare per creare una heatmap (in inglese, "draw a heatmap")?
 
-??matrix
-
-# --> domanda per te: osserva i risultati.
-#
-#     In quali pacchetti si trovano?
-#
-#     Quali funzioni sembrano più pertinenti alla ricerca?
 
 
 ## Cercare aiuto in rete
 
 # Se la documentazione di R non è sufficiente, possiamo utilizzare un motore
-# di ricerca e descrivere con precisione il problema che vogliamo risolvere.
+# di ricerca e descrivere con precisione il problema che vogliamo risolvere,
+# oppure rivolgere la nostra domanda direttamente ad una intelligenza artificaile.
 #
 # Ad esempio, potremmo cercare:
 
 # "come rinominare righe e colonne di un data frame in R"
+# oppure "come creare un violin plot in R"
 
-# Spesso una ricerca in inglese restituisce un numero maggiore di guide,
-# discussioni tecniche ed esempi. La stessa domanda può essere formulata così:
-
-# "how to rename rows and columns of a data frame in R"
-
-# Quando effettui una ricerca, prova a includere:
+# In linea generale, quando effettui una ricerca per ottenere aiuto
+# con un comando o codice di programmazione, prova a specificare sempre:
 #
-# - il linguaggio che stai utilizzando: R;
-# - il tipo di oggetto coinvolto: vector, matrix, list o data frame;
+# - il linguaggio di programmazione che stai utilizzando (es. R);
 # - l'operazione che vuoi eseguire;
-# - l'eventuale messaggio di errore ricevuto.
+# - l'eventuale messaggio di errore ricevuto e che vuoi risolvere.
 
 # Ad esempio, una ricerca generica come:
 
-# "non funziona data frame"
+# "non funziona il data frame"
 
 # sarà probabilmente poco efficace.
 #
@@ -180,22 +174,6 @@ help.search("expression")
 #     Quale argomento permette di richiedere esattamente otto righe?
 
 
-## Usare i video tutorial
-
-# Se trovi difficile leggere la documentazione tecnica, puoi cercare anche
-# video tutorial dedicati a R.
-#
-# Su YouTube sono disponibili tutorial di diverso livello, da quelli
-# introduttivi fino ad argomenti più avanzati.
-#
-# Un esempio è disponibile qui:
-#
-# https://youtu.be/3RWb5U3X-T8
-#
-# Ricorda però che un video può riferirsi a una versione precedente di R
-# o di un pacchetto. Quando possibile, confronta le informazioni trovate
-# con la documentazione ufficiale.
-
 
 ## Che cosa sono i pacchetti di R?
 
@@ -209,7 +187,8 @@ help.search("expression")
 # - documentazione;
 # - esempi;
 # - strumenti dedicati a compiti specifici.
-#
+
+
 # Esistono, ad esempio, pacchetti per:
 #
 # - importare e organizzare dati;
@@ -219,8 +198,10 @@ help.search("expression")
 # - produrre mappe;
 # - analizzare testi;
 # - costruire applicazioni interattive.
-#
-# L'elenco dei pacchetti disponibili su CRAN può essere consultato qui:
+# - [...e per tantissimi altri scopi...]
+
+# L'elenco completo dei pacchetti aggiuntivi che puoi installare in R è
+# disponibile sul sito ufficiale denominato The Comprehensive R Archive Network (CRAN):
 #
 # https://cloud.r-project.org/web/packages/available_packages_by_name.html
 
