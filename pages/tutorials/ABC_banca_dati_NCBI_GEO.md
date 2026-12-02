@@ -104,14 +104,18 @@ m <- exprs(dati_espressione)
 # 4. come puoi visualizzare le prime 6 righe della matrice `m` ?
 
 
-# Passaggio N.4: confrontare l'abbondanza media di ciascun gene tra campioni di tipo diverso
+# Passaggio N.4: confrontare i livelli di espressione genica tra diversi campioni
 
 # In R, con la funzione `summary()` applicata ad una matrice posso ottenere un riassunto dei valori
 # minimi, massimi e medi delle varie colonne della matrice.
 
 ###---> domanda per te: prova ad applicare la funzione `summary()` alla matrice `m`
 
-# con la funzione plot() puoi fare un grafico a dispersione in cui confrontare i livelli di abbondanza dei geni in una colonna della matrice  m rispetto ad un'altra. Ad esempio, con il codice che segue faccio un plot dei primi due campioni della matrice m:
+# In R, con la funzione `plot()` che hai conosciuto precedentemente puoi creare un grafico a dispersione
+# per confrontare i livelli di abbondanza dei geni tra un campione (== una colonna della matrice `m`)
+# e un altro (altra colonna della matrice `m`). Ad esempio, con il codice che segue creo un plot che
+# mette a confronto i livelli di espressione di ciascun gene tra il primo e il secondo campione della matrice `m`:
+
 x <- m[,1] 
 y <- m[,2]
 plot(x, y, main="confronto di espressione genica tra campioni 1 e 2", col.main="blue")
