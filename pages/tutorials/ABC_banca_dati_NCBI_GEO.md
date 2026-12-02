@@ -27,17 +27,20 @@ if (!requireNamespace('GEOquery')) {BiocManager::install("GEOquery")}
 # prova a caricare il pacchetto nella tua sessione di lavoro corrente, utilizzando la funzione `library()`:
 library(GEOquery)
 
-###---> domanda per te: ipotizzando di aver appena scaricato e installato con successo sul tuo PC un pacchetto chiamato "pippo", scrivi 
-###		il comando R con cui caricheresti questo pacchetto nella tua sessione di lavoro
+###---> domanda per te: ipotizzando di aver appena scaricato e installato con successo sul tuo PC
+# un pacchetto chiamato `pippo`, scrivi il comando R con cui caricheresti
+# questo pacchetto nella tua sessione di lavoro.
 
 # In R, puoi controllare i pacchetti caricati nel tuo spazio di lavoro con il seguente comando:
 sessionInfo()
-###---> domanda per te: lancia il comando `sessionInfo()` e usa il suo output per trovare risposta alla seguente domanda:
+###---> domanda per te: lancia il comando `sessionInfo()` e usa il suo output
+# per trovare risposta alla seguente domanda:
 # con quale versione del pacchetto `GEOquery` stai lavorando? 
 
 # Passaggio N.2: utilizzare il pacchetto `GEOquery` per scaricare un set di dati di espressione
 
-# Utilizzeremo la serie di dati di espressione `GSE8597` dal database Gene Expression Omnibus (GEO) nel nostro tutorial.
+# Nel nostro tutorial, utilizzeremo la serie di dati di espressione `GSE8597`
+# dal database Gene Expression Omnibus (GEO).
 # La pagina che descrive questa serie di dati nella banca dati NCBI GEO
 # è accessibile qui: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE8597
 
