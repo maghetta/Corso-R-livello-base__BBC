@@ -6,7 +6,7 @@ title: ABC banca dati NCBI GEO da R
 # Questo tutorial ti insegna i passaggi di base per ottenere dati di espressione dalla banca dati NCBI GEO
 # utilizzando il pacchetto `GEOquery` di R/BIOCONDUCTOR
 
-# Passaggio N.1: installo il pacchetto `GEOquery`
+# Passaggio N.1: installare il pacchetto `GEOquery`
 
 # Per installare un pacchetto BIOCONDUCTOR, devi utilizzare la funzione R `BiocManager::install()`.
 # Ad esempio, per installare il pacchetto `GEOquery` di BIOCONDUCTOR, dovrai usare i seguenti due comandi R:
@@ -28,14 +28,19 @@ library(GEOquery)
 sessionInfo()
 ###---> domanda per te: lancia il comando sessionInfo()e usa il suo output per trovare risposta alla seguente domanda: con quale versione del pacchetto GEOquery stai lavorando? 
 
-# Passaggio N.2: utilizzio il pacchetto GEOquery per scaricare un set di dati di espressione
-# Utilizzeremo la serie di dati di espressione GSE8597 dal database Gene Expression Omnibus (GEO) nel nostro tutorial.
-# La pagina che descrive questa serie di dati nell abnaca dati NCBI GEO è questa: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE8597
-###---> domanda per te: vai al link alla pagina dei dati indicato qui sopra, e:
-# a. trova il titolo di questo set di dati, e copialo qui sotto. 
-# b. Traduci ora il titolo in italiano, e copia la traduzione sotto il titolo originale.
+# Passaggio N.2: utilizzare il pacchetto `GEOquery` per scaricare un set di dati di espressione
+# Utilizzeremo la serie di dati di espressione `GSE8597` dal database Gene Expression Omnibus (GEO) nel nostro tutorial.
+# La pagina che descrive questa serie di dati nella banca dati NCBI GEO è accessibile qui: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE8597
+
+###---> domanda per te: segui il link alla pagina indicato qui sopra, e:
+# a. trova il titolo di questo set di dati, e copialo qui sotto.
+
+# b. Traduci ora il titolo in italiano, e copia la traduzione qui sotto.
+
 # c. scorri la pagina del set di dati fino a trovare la voce "samples" (=campioni): quanti campioni sono inclusi in questo set di dati?
+
 # d. quanti tipi diversi di campioni ci sono in questo set di dati?
+
 
 # ricorda che per ottenere maggiori informazioni su una funzione di R puoi usare il comando '?'
 # ad esempio, puoi ottenere informazioni sulla funzione sum con il seguente comando:
