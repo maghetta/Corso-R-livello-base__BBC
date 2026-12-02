@@ -30,7 +30,8 @@ sessionInfo()
 
 # Passaggio N.2: utilizzare il pacchetto `GEOquery` per scaricare un set di dati di espressione
 # Utilizzeremo la serie di dati di espressione `GSE8597` dal database Gene Expression Omnibus (GEO) nel nostro tutorial.
-# La pagina che descrive questa serie di dati nella banca dati NCBI GEO è accessibile qui: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE8597
+# La pagina che descrive questa serie di dati nella banca dati NCBI GEO
+# è accessibile qui: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE8597
 
 ###---> domanda per te: segui il link alla pagina indicato qui sopra, e:
 # a. trova il titolo di questo set di dati, e copialo qui sotto.
