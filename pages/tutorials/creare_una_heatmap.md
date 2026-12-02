@@ -1,4 +1,8 @@
-Tutorial #2: 
+---
+title: Creare una heatmap in R
+---
+
+```markdown
 FARE UNA HEATMAP DI dati di espressione UTILIZZANDO IL PACCHETTO PHEATMAP di R/BIOCONDUCTOR
 
 Heatmaps
@@ -35,4 +39,4 @@ test <- m[righe_a_caso, ]
 pheatmap(test)
 
 # PER TE: salva l'immagine della heatmap appena creata e caricala su drive insieme agli script R generati come prodotto del lavoro di oggi
-#*****congratulazioni, hai finito!!!*****
+```
