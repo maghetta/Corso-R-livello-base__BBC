@@ -88,10 +88,10 @@ abline(modello, col = "red", lwd = 2, lty=2)	# comando che aggiunge la retta di 
 # col = "red"	--> definisce il colore della retta (color)
 # lwd = 2 --> definisce lo spessore della retta (line width)
 # lty = 2 --> definisce il tipo di retta: 1 = continua; 2 = tratteggiata (line type)
-```
 
 ###---> domanda per te: prova a modificare il codice del plot qui sopra per:
 # a.) fare un plot di confronto dei livelli di abbondanza dei geni tra il campione 1 e il campione 6.  (modifica opportunamente  anche il titolo)
 # b.) aggiungere una retta di regressione lineare al plot che compaia come linea continua di colore "cyan"
 
-###---> domandaccia per te: che differenza noti tra il plimo e secondo plot? Secondo te sono più simili i campioni 1 e 2 o i campioni 1 e 6? Perché?
+###---> domandaccia per te: che differenza noti tra il primo e secondo plot? Secondo te sono più simili i campioni 1 e 2 o i campioni 1 e 6? Perché?
+```
