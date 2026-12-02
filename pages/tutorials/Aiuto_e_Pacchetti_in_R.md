@@ -19,7 +19,7 @@ title: Aiuto e Pacchetti in R
 # R è un linguaggio molto ben documentato ed è supportato da una comunità
 # di utenti ampia e attiva. Immagina di conoscere già il nome di una funzione R
 # che vuoi usare, pensa ad esempio alle funzioni R che hai conosciuto nei tutorial
-# fatti fin qui, ma di avere dubbi su come utilizzarla, o come modificarne il
+# svolti fin qui, ma di avere dubbi su come utilizzarla, o su come modificarne il
 # comportamento di default. Ad esempio, di non sapere quali argomenti accetta.
 
 # In questo caso puoi aprire la relativa pagina di documentazione digitando:
@@ -28,23 +28,23 @@ title: Aiuto e Pacchetti in R
 ?row.names
 
 # Domanda per te:
-# 1. con quale comando R useresti per consultare la documentazione della funzione `round()`?
+# 1. quale comando R useresti per consultare la documentazione della funzione `round()`?
 # 2. cosa fa questa funzione?
 # 3. utilizza la funzione `round()` per stampare a video il valore di pi greco (3.1415926535)
 #    arrotondato alla 3a cifra decimale
 
 
-# In alternativa, puoi usare la funzione `help()` per consultare la pagina di documentazione
+# Esiste anche un altro modo per consultare la pagina di documentazione
 # di una data funzione R di tuo interesse.
 # Ad esempio, puoi aprire la documentazione della funzione `row.names()` digitando il comando:
 help(row.names)
 
-# Domanda per te: utilizzando la funzione `help()` in modo simile a quanto appena visto qui sopra, quale comando useresti per
-#  accedere alla documentazione della funzione `floor()` ?
+# Domanda per te: utilizzando la funzione `help()` in modo simile a quanto appena visto qui sopra, quale comando R useresti per
+#  accedere alla documentazione della funzione `sum()` ?
 
 
 
-# I due comandi aprono la stessa pagina della documentazione.
+# Entrambi i comandi appena visti aprono la stessa pagina di documentazione.
 
 
 ## Come leggere la documentazione di una funzione
@@ -72,7 +72,7 @@ help(row.names)
 #    Contiene esempi di utilizzo della funzione.
 #    In genere si trova nella parte finale della pagina.
 
-# --> domanda per te: consulta la documentazione di `row.names()`.
+# --> domanda per te: consulta la documentazione di `sum()`.
 #
 #     Qual è lo scopo della funzione?
 #
@@ -86,7 +86,7 @@ help(row.names)
 # Se vuoi visualizzare ed eseguire gli esempi associati a una funzione,
 # puoi utilizzare `example()` specificando il nome della funzione:
 
-example(row.names)
+example(sum)
 
 # R eseguirà nella console gli esempi presenti nella relativa documentazione.
 
