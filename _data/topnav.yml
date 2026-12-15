@@ -31,5 +31,11 @@ subitems:
       url: /ABC_Grafici
     - title: Liste in R
       url: /Liste_in_R
+    - title: Aiuto e Pacchetti in R
+      url: /Aiuto_e_Pacchetti_in_R
+    - title: Ottenere dati dalla banca dati NCBI GEO in R
+      url: /ABC_banca_dati_NCBI_GEO
+    - title: Creare una heatmap in R
+      url: /creare_una_heatmap_in_R
     
 
