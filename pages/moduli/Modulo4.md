@@ -99,7 +99,6 @@ In questo tutorial imparerai a creare e maneggiare una lista, selezionarne alcun
 <br>Puoi visualizzare o scaricare il tutorial da [qui](https://maghetta.github.io/Corso-R-livello-base__BBC/Liste_in_R)
 
 
-
 ## Ottenere aiuto in R
 
 Come abbiamo detto, tra i punti di forza di R c'è il fatto di essere un linguaggio molto ben documentato e supportato da una vasta e attiva comunità di utenti.
@@ -158,44 +157,8 @@ I pacchetti di R disponibili dal *CRAN* per essere installati sul proprio PC son
 I pacchetti di R disponibili dal progetto *Bioconductor* per essere installati sul proprio PC, e caricati all'occorrenza nella propria sessione di lavoro di R sono elencati [qui](https://www.bioconductor.org/packages/release/BiocViews.html#___Software).
 
 <br>
-<br>
 
-Per utilizzare un pacchetto di R sul nostro computer, seguire 2 passaggi:
-
-
-1. **installare il pacchetto sul nostro PC** con la funzione R **install.packages()**
-
-```
-# Esempio:
-install.packages("palmerpenguins") 		# nota il nome del pacchetto messo tra virgolette
-```
-
-NOTA 1: questo lo possiamo fare SOLO sulla nostra console R locale, dove abbiamo permessi adeguati
-
-NOTA 2: questo passaggio sarà necessario solo la prima volta che usiamo un nuovo pacchetto
-
-
-2. **caricare il dato pacchetto nella propria sessione di lavoro** di R,  con la funzione **library()**:
-
-```
-# Esempio:
-library(palmerpenguins)                 # nota il nome del pacchetto scritto senza virgolette
-```
-
-NOTA: questo passaggio sarà necessario ogni volta che vorremo utilizzare le funzioni di un dato pacchetto R nella nostra sessione di lavoro
-
-
-Un paio di riferimenti utili:
-
-- Un comando utile per controllare quali pacchetti abbiamo caricato nella nostra sessione di lavoro è: sessionInfo()
-
-Prova ad esempio a digitare il seguente comando di R nella console di R che utilizzi di solito:
-
-```
-sessionInfo()
-```
-
-- Ogni pacchetto di R ha una pagina dedicata, dove è anche possibile scaricare la documentazione che ci insegna ad usarlo. Es.: fai click sul nome *palmerpenguins* nell'elenco di pacchetti che trovi [a questo link](https://cloud.r-project.org/web/packages/available_packages_by_name.html) per accedere alla pagina di documentazione del pacchetto palmerpenguins
+Ogni pacchetto di R ha una pagina dedicata, dove è anche possibile scaricare la documentazione che ci insegna ad usarlo. Es.: fai click sul nome *palmerpenguins* nell'elenco di pacchetti che trovi [a questo link](https://cloud.r-project.org/web/packages/available_packages_by_name.html) per accedere alla pagina di documentazione del pacchetto palmerpenguins
 
 NOTA: per scoprire come installare e caricare pacchetti in R, avremmo anche potuto applicare quanto appena imparato. E cioé, chiedere a un motore di ricerca per trovare aiuto su come fare. Prova ad esempio a cercare su [https://www.google.com/](https://www.google.com/) la seguente combinazione di parole:
 
@@ -212,34 +175,13 @@ Suggerimento extra: se leggere la documentazione non ti piace, dai uno sguardo a
 
 
 <br>
+<br>
 
-## Esempio di installazione ed uso di un pacchetto R
+## Svolgimento del tutorial: Aiuto e Pacchetti in R
+In questo tutorial imparerai come accedere alla documentazione di una funzione R di cui conosci già il nome, ad esempio, per scoprire quali argomenti puoi o devi fornire. Vedrai anche come cercare una funzione R adatta a svolgere un determinato compito, quando non ne conosci ancora il nome (ammesso, naturalmente, che una funzione per farlo esista già!). (a proposito: ancora prima di immergerti nel tutorial, ti viene in mente un modo alternativo, esterno a R/RStudio, per scoprire come si usa una funzione R e quali argomenti accetta?)
 
-**Premessa:**
-Per eseguire il codice di esempio qui di seguito, **ti servirà una console di R**. Ad esempio, quella fornita da **RStudio**.
+<br>Puoi visualizzare o scaricare il tutorial da [qui](https://maghetta.github.io/Corso-R-livello-base__BBC/Aiuto_e_Pacchetti_in_R)
 
-In questo esempio, utilizzeremo il pacchetto dplyr per dimostrare come caricare un pacchetto e applicare alcune delle sue funzioni per la manipolazione dei dati.
 
-## Installazione del Pacchetto
-Se non hai già installato il pacchetto `dplyr`, puoi farlo con il comando **install.packages()**. Questa operazione deve essere eseguita solo una volta.
 
-```
-# Installazione del pacchetto dplyr (da eseguire una sola volta)
-install.packages("dplyr")
-# questo comando si connette alla fonte sul web che mantiene il dato pacchetto,
-# e lo scarica sul tuo PC rendendolo così disponibile quando ne hai bisogno.
-```
 
-```
-# Caricamento del pacchetto dplyr nel tuo spazio di lavoro
-library(dplyr)
-```
-
-Con il comando `library(dplyr)` hai reso disponibii tutte le funzioni del pacchetto `dplyr` nella tua sessione di lavoro.
-Ad esempio, puoi ora utilizzare la funzione `arrange()` disponibile da questo pacchetto per ordinare il data frame `mtcars`
-secondo l'ordine decrescente dei valori della sua colonna `hp`
-
-```
-mtcars_sorted <- arrange(mtcars, desc(hp))
-head(mtcars_sorted)
-```
